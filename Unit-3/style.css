@@ -1,0 +1,47 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #000;
+    color: white;
+    font-family: "Poppins", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.hero {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 40px;
+}
+
+.poster-card {
+    flex: 1 1 200px;
+    max-width: 250px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.poster-card:hover {
+    transform: scale(1.05);
+}
+
+.poster {
+    width: 200px;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(255, 255, 255, 0.1);
+}
+
+.poster-card h3 {
+    margin: 10px 0 5px 0;
+    font-size: 1.1rem;
+}
+
+.poster-card p {
+    color: #aaa;
+    font-size: 0.9rem;
+}
